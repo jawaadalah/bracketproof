@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bracketproof"
+version = "1.0.0"
+description = "Verifiably fair tournament brackets — commit-reveal seeding so anyone can re-derive the draw and prove the matchups were not rigged. Single-file Python, stdlib only, no LLM, no API key."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+keywords = ["cli", "tournament", "bracket", "commit-reveal", "fairness", "verification", "developer-tools"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Testing",
+]
+
+[project.urls]
+Homepage = "https://github.com/jawaadalah/bracketproof"
+Repository = "https://github.com/jawaadalah/bracketproof"
+
+[project.scripts]
+bracketproof = "bracketproof:main"
+
+[tool.setuptools]
+py-modules = ["bracketproof", "selftest"]
